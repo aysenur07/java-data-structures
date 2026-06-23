@@ -1,0 +1,42 @@
+Data structures are fundamental concepts in computer science and programming.
+A data structure is a way of organizing and storing data in a computer so that it can be accessed and modified efficiently.
+Different kinds of data structures are suited to different kinds of applications and some are highly specialized to specific tasks.
+
+Arrays are one of the most basic data structures. An array stores elements in contiguous memory locations.
+Arrays provide fast access to elements using an index. The time complexity of accessing an element in an array is O(1).
+
+Linked lists consist of nodes where each node contains data and a pointer to the next node.
+Unlike arrays linked lists do not store elements in contiguous memory locations.
+Linked lists allow efficient insertion and deletion of elements.
+
+Stacks follow the Last In First Out principle known as LIFO.
+Elements are pushed onto the stack and popped from the stack.
+Stacks are used in function call management recursion and expression evaluation.
+
+Queues follow the First In First Out principle known as FIFO.
+Elements are enqueued at the rear and dequeued from the front.
+Queues are used in scheduling algorithms breadth first search and buffering.
+
+Trees are hierarchical data structures with a root node and subtrees of children.
+Binary trees have at most two children per node called left and right child.
+Binary search trees allow efficient searching insertion and deletion operations.
+
+AVL trees are self balancing binary search trees.
+The height difference between left and right subtrees is at most one.
+AVL trees guarantee O log n time complexity for search insertion and deletion.
+
+Hash tables store key value pairs and provide fast average case lookup.
+A hash function maps keys to indices in an array called a hash table.
+Collision resolution strategies include chaining and open addressing.
+
+Graphs consist of vertices and edges connecting them.
+Graphs can be directed or undirected weighted or unweighted.
+Common graph algorithms include depth first search breadth first search and Dijkstra algorithm.
+
+Sorting algorithms arrange elements in a specific order such as ascending or descending.
+Common sorting algorithms include bubble sort selection sort insertion sort merge sort and quick sort.
+The time complexity of merge sort and quick sort is O n log n on average.
+
+Algorithm analysis involves studying the efficiency of algorithms in terms of time and space complexity.
+Big O notation describes the upper bound of an algorithm time complexity.
+Understanding data structures and algorithms is essential for writing efficient programs.
